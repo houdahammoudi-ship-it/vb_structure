@@ -1,0 +1,22 @@
+C:\projet cal\structure et tableau\structure et tableau\obj\Debug\net8.0-windows\structure_et_tableau.Form1.resources
+C:\projet cal\structure et tableau\structure et tableau\obj\Debug\net8.0-windows\structure et tableau.vbproj.GenerateResource.cache
+C:\projet cal\structure et tableau\structure et tableau\obj\Debug\net8.0-windows\structure et tableau.GeneratedMSBuildEditorConfig.editorconfig
+C:\projet cal\structure et tableau\structure et tableau\obj\Debug\net8.0-windows\structure et tableau.AssemblyInfoInputs.cache
+C:\projet cal\structure et tableau\structure et tableau\obj\Debug\net8.0-windows\structure et tableau.AssemblyInfo.vb
+C:\projet cal\structure et tableau\structure et tableau\obj\Debug\net8.0-windows\structure et tableau.vbproj.CoreCompileInputs.cache
+C:\projets\structure et tableau\structure et tableau\bin\Debug\net8.0-windows\structure et tableau.exe
+C:\projets\structure et tableau\structure et tableau\bin\Debug\net8.0-windows\structure et tableau.deps.json
+C:\projets\structure et tableau\structure et tableau\bin\Debug\net8.0-windows\structure et tableau.runtimeconfig.json
+C:\projets\structure et tableau\structure et tableau\bin\Debug\net8.0-windows\structure et tableau.dll
+C:\projets\structure et tableau\structure et tableau\bin\Debug\net8.0-windows\structure et tableau.pdb
+C:\projets\structure et tableau\structure et tableau\obj\Debug\net8.0-windows\structure_et_tableau.Form1.resources
+C:\projets\structure et tableau\structure et tableau\obj\Debug\net8.0-windows\structure et tableau.vbproj.GenerateResource.cache
+C:\projets\structure et tableau\structure et tableau\obj\Debug\net8.0-windows\structure et tableau.GeneratedMSBuildEditorConfig.editorconfig
+C:\projets\structure et tableau\structure et tableau\obj\Debug\net8.0-windows\structure et tableau.AssemblyInfoInputs.cache
+C:\projets\structure et tableau\structure et tableau\obj\Debug\net8.0-windows\structure et tableau.AssemblyInfo.vb
+C:\projets\structure et tableau\structure et tableau\obj\Debug\net8.0-windows\structure et tableau.vbproj.CoreCompileInputs.cache
+C:\projets\structure et tableau\structure et tableau\obj\Debug\net8.0-windows\structure et tableau.dll
+C:\projets\structure et tableau\structure et tableau\obj\Debug\net8.0-windows\refint\structure et tableau.dll
+C:\projets\structure et tableau\structure et tableau\obj\Debug\net8.0-windows\structure et tableau.pdb
+C:\projets\structure et tableau\structure et tableau\obj\Debug\net8.0-windows\structure et tableau.genruntimeconfig.cache
+C:\projets\structure et tableau\structure et tableau\obj\Debug\net8.0-windows\ref\structure et tableau.dll

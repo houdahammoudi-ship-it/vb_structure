@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "structure et tableau", "structure et tableau\structure et tableau.vbproj", "{B741A0CA-C07B-43C0-AC93-A875D7B26F52}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B741A0CA-C07B-43C0-AC93-A875D7B26F52}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B741A0CA-C07B-43C0-AC93-A875D7B26F52}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B741A0CA-C07B-43C0-AC93-A875D7B26F52}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B741A0CA-C07B-43C0-AC93-A875D7B26F52}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6A239671-4002-4CCA-9EEC-6BCE01E4B40A}
+	EndGlobalSection
+EndGlobal
